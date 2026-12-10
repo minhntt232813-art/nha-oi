@@ -1,0 +1,14 @@
+{
+  "name": "nha-oi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Sàn cho thuê nhà: chủ nhà đăng ảnh, khách thuê chọn, sàn thu hoa hồng",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "reset": "node reset.js",
+    "test": "node --test"
+  }
+}
